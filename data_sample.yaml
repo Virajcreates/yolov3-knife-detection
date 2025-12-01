@@ -1,0 +1,9 @@
+names:
+- Straight_Knife
+- Folding_Knife
+- Scissor
+- Utility_Knife
+- Multi-tool_Knife
+nc: 5
+train: C:\Users\viraj\Documents\Virajs Projects\EC\yolov3_project\dataset\sample_test\images
+val: C:\Users\viraj\Documents\Virajs Projects\EC\yolov3_project\dataset\sample_test\images

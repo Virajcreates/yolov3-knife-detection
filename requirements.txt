@@ -1,0 +1,14 @@
+# Core
+numpy<2.0
+pandas
+matplotlib
+seaborn
+tqdm
+PyYAML
+Pillow
+
+# Deep Learning (Specific versions may vary based on CUDA)
+torch
+torchvision
+
+# Note: The YOLOv3 repository has its own requirements.txt which is installed by the notebook.

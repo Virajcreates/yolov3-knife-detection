@@ -1,0 +1,30 @@
+# Environments
+env/
+venv/
+.env
+yolov3_env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset and Weights
+dataset/
+*.zip
+*.pt
+*.weights
+
+# YOLOv3 generated folders
+yolov3/
+runs/
+inference_results/
+sample_results/
+evaluation_plots/
+
+# IDE
+.vscode/
+.idea/
